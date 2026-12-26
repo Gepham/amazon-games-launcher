@@ -1,0 +1,3 @@
+# Amazon Games Launcher
+
+WIP.
